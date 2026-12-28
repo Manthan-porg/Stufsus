@@ -1,606 +1,821 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stuffsus</title>
+    <!-- Still adding icons   -->
+    <link rel="icon" href="images/shopping-bag.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
 
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>
-        Stuffsus
-    </title>
-        <!-- Still adding icons   -->
-        <link rel="icon" href="images/shopping-bag.png" 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
-        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="index.css">
-</head>
-
-<body>
-
-
+  <body>
     <div class="main">
-
-        <!-- Navbar starts  -->
-        <div class="container main-container navbar">
-            <button class="navbar-toggler nav-menu-toggler border border-0" type="button" data-bs-toggle="offcanvas"
-                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="logo"><a href="#"><i class="fa-brands fa-studiovinari hover-rotate"></i> Stuffsus</a></div>
-            <div class="nav-menu-1">
-
-                <ul class="nav-menu">
-                    <li class="nav-items hover-2"><a href="#">Demands</a></li>
-                    <li class="nav-items hover-2"><a href="#">Shop</a></li>
-                    <li class="nav-items hover-2"><a href="#">Blog</a></li>
-                </ul>
-            </div>
-            <div class="nav-menu-2">
-
-                <ul class="nav-menu" id="menu2">
-                    <li class="nav-items hover-2"><a href="#"><i class="fa-solid fa-magnifying-glass"></i></a></li>
-                    <li class="nav-items hover-2"><a href="#"><i class="fa-solid fa-circle-user"></i></a></li>
-                    <li class="nav-items hover-2"><a href="#"><i class="fa-solid fa-cart-shopping"></i></a></li>
-                </ul>
-            </div>
-            <button type="button" class="btn  position-relative cart-btn">
-                <i class="fa-solid fa-cart-shopping "></i>
-                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
-                    5
-
-                </span>
-            </button>
-            <div class="offcanvas offcanvas-end off " tabindex="-1" id="offcanvasNavbar"
-                aria-labelledby="offcanvasNavbarLabel">
-                <div class="offcanvas-header bg-dark ">
-                    <a href="" class="text-decoration-none text-white ">
-                        <h5 class="offcanvas-title fs-6 fw-bold" id="offcanvasNavbarLabel"><i
-                                class="fa-solid fa-circle-user fs-2"> </i>
-                            Login & Sign up</h5>
-                    </a>
-                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-                </div>
-                <div class="offcanvas-body">
-                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
-                        <li class="nav-item">
-                            <a class="nav-link active " aria-current="page" href="#">Demands</a>
-                        </li>
-                        <li class="nav-item ">
-                            <a class="nav-link" href="#">Shop</a>
-                        </li>
-                        <li class="nav-item ">
-                            <a class="nav-link" href="#">Blog</a>
-                        </li>
-                    </ul> <br>
-                    <hr>
-                    <br>
-                    <form class="d-flex mt-3" role="search">
-                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-                        <button class="btn btn-outline-success" type="submit">Search</button>
-                    </form>
-                </div>
-            </div>
+      <!-- Navbar starts  -->
+      <div class="container main-container navbar">
+        <button
+          class="navbar-toggler nav-menu-toggler border border-0"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="logo">
+          <a href="#"
+            ><i class="fa-brands fa-studiovinari hover-rotate"></i> Stuffsus</a
+          >
         </div>
-        <!-- Navbar ends -->
-
-        <div class="main-bg-txt ">
-            <h1>Shop</h1>
+        <div class="nav-menu-1">
+          <ul class="nav-menu">
+            <li class="nav-items hover-2"><a href="#">Demands</a></li>
+            <li class="nav-items hover-2"><a href="#">Shop</a></li>
+            <li class="nav-items hover-2"><a href="#">Blog</a></li>
+          </ul>
         </div>
+        <div class="nav-menu-2">
+          <ul class="nav-menu" id="menu2">
+            <li class="nav-items hover-2">
+              <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            </li>
+            <li class="nav-items hover-2">
+              <a href="#"><i class="fa-solid fa-circle-user"></i></a>
+            </li>
+            <li class="nav-items hover-2">
+              <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+            </li>
+          </ul>
+        </div>
+        <button type="button" class="btn position-relative cart-btn">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span
+            class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+          >
+            5
+          </span>
+        </button>
+        <div
+          class="offcanvas offcanvas-end off"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header bg-dark">
+            <a href="" class="text-decoration-none text-white">
+              <h5
+                class="offcanvas-title fs-6 fw-bold"
+                id="offcanvasNavbarLabel"
+              >
+                <i class="fa-solid fa-circle-user fs-2"> </i> Login & Sign up
+              </h5>
+            </a>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#"
+                  >Demands</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Shop</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Blog</a>
+              </li>
+            </ul>
+            <br />
+            <hr />
+            <br />
+            <form class="d-flex mt-3" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <!-- Navbar ends -->
 
-
-
-
+      <div class="main-bg-txt">
+        <h1>Shop</h1>
+      </div>
     </div>
 
     <div class="secondary container">
-        <div class="main-secondary">
-            <div class="row">
-                <div class="col-lg-7 col-md-12">
-                    <h1 id="need" class="ms-4 my-2">Give All You Need</h1>
-                </div>
-                <div class="col-lg-5 col-md-12 mb-2">
-                    <form class="container-fluid border search-panel-2 ">
-                        <div class="input-group ">
-                            <span class="input-group-text border-0 bg-white" id="basic-addon1"><i
-                                    class="fa-solid fa-magnifying-glass"></i></span>
-                            <input type="text" class="form-control border-0" placeholder="Search on Stuffsus"
-                                aria-label="Username" aria-describedby="basic-addon1" />
-                            <span class="badge text-secondary bg-white"><button type="button"
-                                    class="btn btn-dark">Search</button></span>
-                        </div>
-                    </form>
-                </div>
-            </div>
-            <div class="container-fluid">
-                <div class="row">
-                    <div class="col-12 col-md-3 col-lg-2 border-0 p-0">
-                        <div class="accordion accordion-flush" id="accordionFlushExample">
-                            <div class="accordion-item">
-                                <h3 style="font-size: min(1.5rem , 5.5vw); font-weight: 700; margin: 0.5rem;">Category
-                                </h3>
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseOne">
-                                        <span><i class="fa-solid fa-shop"></i> All Product</span>
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseOne" class="accordion-collapse collapse">
-                                    <div class="accordion-body p-2">
-                                        <ul class="list-group list-group-flush">
-                                            <li class="list-group-item"><i class="fa-solid fa-house"></i> For Home</li>
-                                            <li class="list-group-item"><i class="fa-solid fa-music"></i> For Music</li>
-                                            <li class="list-group-item"><i class="fa-solid fa-mobile-screen-button"></i>
-                                                For Phone</li>
-                                            <li class="list-group-item"><i class="fa-solid fa-box-archive"></i> For
-                                                Storage</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseTwo">
-                                        <span><i class="fa-solid fa-truck"></i> New Arrival</span>
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseTwo" class="accordion-collapse collapse">
-                                    <div class="accordion-body p-2">
-                                        <ul class="list-group list-group-flush">
-                                            <li class="list-group-item"><i class="fa-solid fa-chart-column"></i> Latest
-                                            </li>
-                                            <li class="list-group-item"><i class="fa-solid fa-vest-patches"></i> Fashion
-                                            </li>
-                                            <li class="list-group-item"><i class="fa-solid fa-arrow-trend-up"></i>
-                                                Trendy</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseThree">
-                                        <span><i class="fa-solid fa-ranking-star"></i> Best Seller</span>
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseThree" class="accordion-collapse collapse">
-                                    <div class="accordion-body p-2">
-                                        <ul class="list-group list-group-flush">
-                                            <li class="list-group-item"><i class="fa-solid fa-bolt"></i> Top Rated</li>
-                                            <li class="list-group-item">#1 Bestseller</li>
-                                            <li class="list-group-item">#2 Bestseller</li>
-                                            <li class="list-group-item">#3 Bestseller</li>
-                                        </ul>
-                                    </div>
-                                </div>
-                            </div>
-                            <hr>
-                        </div>
-                    </div>
-
-                    <div class="col-12 col-md-9 col-lg-10">
-                        <div class="row g-2 p-3">
-                            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
-                                <div class="product-card position-relative hover-1">
-                                    <div class="product-tag">Other</div>
-                                    <img src="images/phone-holder.jpg" class="product-image" alt="Phone Holder">
-                                    <div class="mt-3 text-center">
-                                        <h6 class="fw-bold mb-1">Phone Holder Sakti</h6>
-                                        <p class="rating mb-2">
-                                            <i class="fa fa-star"></i> 5.0 <span class="review">(1.2k Reviews)</span>
-                                        </p>
-                                        <h5 class="fw-bold mb-3">$29.90</h5>
-                                        <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                            <button class="btn btn-outline-dark">Add to Cart</button>
-                                            <button class="btn btn-dark">Buy Now</button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
-                                <div class="product-card hover-1 position-relative">
-                                    <div class="product-tag">Other</div>
-                                    <img src="images/headphone-2.jpg" class="product-image" alt="Phone Holder">
-                                    <div class="mt-3 text-center">
-                                        <h6 class="fw-bold mb-1">Headsound</h6>
-                                        <p class="rating mb-2">
-                                            <i class="fa fa-star"></i> 5.0 <span class="review">(1.2k Reviews)</span>
-                                        </p>
-                                        <h5 class="fw-bold mb-3">$12.90</h5>
-                                        <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                            <button class="btn btn-outline-dark">Add to Cart</button>
-                                            <button class="btn btn-dark">Buy Now</button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
-                                <div class="product-card hover-1 position-relative">
-                                    <div class="product-tag">Other</div>
-                                    <img src="images/cleaner.jpeg" class="product-image" alt="Phone Holder">
-                                    <div class="mt-3 text-center">
-                                        <h6 class="fw-bold mb-1">Adudu Cleaner</h6>
-                                        <p class="rating mb-2">
-                                            <i class="fa fa-star"></i> 4.4 <span class="review">(1k Reviews)</span>
-                                        </p>
-                                        <h5 class="fw-bold mb-3">$29.90</h5>
-                                        <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                            <button class="btn btn-outline-dark">Add to Cart</button>
-                                            <button class="btn btn-dark">Buy Now</button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
-                                <div class="product-card hover-1 position-relative">
-                                    <div class="product-tag">Other</div>
-                                    <img src="images/camera-2.jpg" class="product-image" alt="Phone Holder">
-                                    <div class="mt-3 text-center">
-                                        <h6 class="fw-bold mb-1">Camera</h6>
-                                        <p class="rating mb-2">
-                                            <i class="fa fa-star"></i> 4.9 <span class="review">(1.2k Reviews)</span>
-                                        </p>
-                                        <h5 class="fw-bold mb-3">$50.00</h5>
-                                        <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                            <button class="btn btn-outline-dark">Add to Cart</button>
-                                            <button class="btn btn-dark">Buy Now</button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
-                                <div class="product-card hover-1 position-relative">
-                                    <div class="product-tag">Other</div>
-                                    <img src="images/speaker-2.jpg" class="product-image" alt="Phone Holder">
-                                    <div class="mt-3 text-center">
-                                        <h6 class="fw-bold mb-1">Stuffsus Peker 32</h6>
-                                        <p class="rating mb-2">
-                                            <i class="fa fa-star"></i> 5.0 <span class="review">(1.2k Reviews)</span>
-                                        </p>
-                                        <h5 class="fw-bold mb-3">$9.90</h5>
-                                        <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                            <button class="btn btn-outline-dark">Add to Cart</button>
-                                            <button class="btn btn-dark">Buy Now</button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
-                                <div class="product-card hover-1 position-relative">
-                                    <div class="product-tag">Other</div>
-                                    <img src="images/earbuds.webp" class="product-image" alt="Phone Holder">
-                                    <div class="mt-3 text-center">
-                                        <h6 class="fw-bold mb-1">Stuffus R175</h6>
-                                        <p class="rating mb-2">
-                                            <i class="fa fa-star"></i> 4.8 <span class="review">(1.2k Reviews)</span>
-                                        </p>
-                                        <h5 class="fw-bold mb-3">$34.10</h5>
-                                        <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                            <button class="btn btn-outline-dark">Add to Cart</button>
-                                            <button class="btn btn-dark">Buy Now</button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
-                                <div class="product-card hover-1 position-relative">
-                                    <div class="product-tag">Other</div>
-                                    <img src="images/phone-holder.jpg" class="product-image" alt="Phone Holder">
-                                    <div class="mt-3 text-center">
-                                        <h6 class="fw-bold mb-1">Phone Holder Sakti</h6>
-                                        <p class="rating mb-2">
-                                            <i class="fa fa-star"></i> 5.0 <span class="review">(1.2k Reviews)</span>
-                                        </p>
-                                        <h5 class="fw-bold mb-3">$29.90</h5>
-                                        <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                            <button class="btn btn-outline-dark">Add to Cart</button>
-                                            <button class="btn btn-dark">Buy Now</button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
-                                <div class="product-card hover-1 position-relative">
-                                    <div class="product-tag">Other</div>
-                                    <img src="images/headphone-2.jpg" class="product-image" alt="Phone Holder">
-                                    <div class="mt-3 text-center">
-                                        <h6 class="fw-bold mb-1">Headsound</h6>
-                                        <p class="rating mb-2">
-                                            <i class="fa fa-star"></i> 5.0 <span class="review">(1.2k Reviews)</span>
-                                        </p>
-                                        <h5 class="fw-bold mb-3">$39.90</h5>
-                                        <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                            <button class="btn btn-outline-dark">Add to Cart</button>
-                                            <button class="btn btn-dark">Buy Now</button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-sm-6 col-md-4 col-lg-4">
-                                <div class="product-card hover-1 position-relative">
-                                    <div class="product-tag">Other</div>
-                                    <img src="images/speaker-2.jpg" class="product-image" alt="Phone Holder">
-                                    <div class="mt-3 text-center">
-                                        <h6 class="fw-bold mb-1">Stuffus Peker 32</h6>
-                                        <p class="rating mb-2">
-                                            <i class="fa fa-star"></i> 5.0 <span class="review">(1.2k Reviews)</span>
-                                        </p>
-                                        <h5 class="fw-bold mb-3">$29.90</h5>
-                                        <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                            <button class="btn btn-outline-dark">Add to Cart</button>
-                                            <button class="btn btn-dark">Buy Now</button>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="row p-3 ">
-
-                            <div class="col-12 d-flex justify-content-center ">
-                                <nav aria-label="Page navigation example">
-                                    <ul class="pagination">
-                                        <li class="page-item ">
-                                            <a class="page-link pagi-link " href="#" aria-label="Previous">
-                                                <span aria-hidden="true">&laquo;</span>
-                                            </a>
-                                        </li>
-                                        <li class="page-item "><a class="page-link pagi-link" href="#">1</a></li>
-                                        <li class="page-item "><a class="page-link pagi-link" href="#">2</a></li>
-                                        <li class="page-item "><a class="page-link pagi-link" href="#">3</a></li>
-                                        <li class="page-item">
-                                            <a class="page-link pagi-link" href="#" aria-label="Next">
-                                                <span aria-hidden="true">&raquo;</span>
-                                            </a>
-                                        </li>
-                                    </ul>
-                                </nav>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-
+      <div class="main-secondary">
+        <div class="row">
+          <div class="col-lg-7 col-md-12">
+            <h1 id="need" class="ms-4 my-2">Give All You Need</h1>
+          </div>
+          <div class="col-lg-5 col-md-12 mb-2">
+            <form class="container-fluid border search-panel-2">
+              <div class="input-group">
+                <span
+                  class="input-group-text border-0 bg-white"
+                  id="basic-addon1"
+                  ><i class="fa-solid fa-magnifying-glass"></i
+                ></span>
+                <input
+                  type="text"
+                  class="form-control border-0"
+                  placeholder="Search on Stuffsus"
+                  aria-label="Username"
+                  aria-describedby="basic-addon1"
+                />
+                <span class="badge text-secondary bg-white"
+                  ><button type="button" class="btn btn-dark">
+                    Search
+                  </button></span
+                >
+              </div>
+            </form>
+          </div>
         </div>
-        <div class="recomendation">
-            <h1>Explore Our Recomendation <i class="fa-regular fa-circle-right hover-2"></i></h1>
-
-            <div class="rec-parent">
-                <div class="rec-child">
-                    <div class="smrec-pro-card hover-1">
-                        <img src="images/camera-2.jpg" alt="">
-                        <div class="sm-title">
-                            <h6>Camera</h6>
-                        </div>
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-12 col-md-3 col-lg-2 border-0 p-0">
+              <div class="accordion accordion-flush" id="accordionFlushExample">
+                <div class="accordion-item">
+                  <h3
+                    style="
+                      font-size: min(1.5rem, 5.5vw);
+                      font-weight: 700;
+                      margin: 0.5rem;
+                    "
+                  >
+                    Category
+                  </h3>
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#flush-collapseOne"
+                    >
+                      <span><i class="fa-solid fa-shop"></i> All Product</span>
+                    </button>
+                  </h2>
+                  <div
+                    id="flush-collapseOne"
+                    class="accordion-collapse collapse"
+                  >
+                    <div class="accordion-body p-2">
+                      <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                          <i class="fa-solid fa-house"></i> For Home
+                        </li>
+                        <li class="list-group-item">
+                          <i class="fa-solid fa-music"></i> For Music
+                        </li>
+                        <li class="list-group-item">
+                          <i class="fa-solid fa-mobile-screen-button"></i> For
+                          Phone
+                        </li>
+                        <li class="list-group-item">
+                          <i class="fa-solid fa-box-archive"></i> For Storage
+                        </li>
+                      </ul>
                     </div>
-                    <div class="product-card hover-1 position-relative pro-rec">
-                        <div class="product-tag">Other</div>
-                        <img src="images/camera-2.jpg" class="product-image" alt="Phone Holder">
-                        <div class="mt-3 text-center">
-                            <h6 class="fw-bold mb-1">Camera</h6>
-                            <p class="rating mb-2">
-                                <i class="fa fa-star"></i> 4.9 <span class="review">(1.2k Reviews)</span>
-                            </p>
-                            <h5 class="fw-bold mb-3">$50.00</h5>
-                            <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                <button class="btn btn-outline-dark">Add to Cart</button>
-                                <button class="btn btn-dark">Buy Now</button>
-                            </div>
-                        </div>
-                    </div>
+                  </div>
                 </div>
-                <div class="rec-child">
-                    <div class="smrec-pro-card hover-1">
-                        <img src="images/tws.webp" alt="">
-                        <div class="sm-title">
-                            <h6>TWS earphones</h6>
-                        </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#flush-collapseTwo"
+                    >
+                      <span><i class="fa-solid fa-truck"></i> New Arrival</span>
+                    </button>
+                  </h2>
+                  <div
+                    id="flush-collapseTwo"
+                    class="accordion-collapse collapse"
+                  >
+                    <div class="accordion-body p-2">
+                      <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                          <i class="fa-solid fa-chart-column"></i> Latest
+                        </li>
+                        <li class="list-group-item">
+                          <i class="fa-solid fa-vest-patches"></i> Fashion
+                        </li>
+                        <li class="list-group-item">
+                          <i class="fa-solid fa-arrow-trend-up"></i> Trendy
+                        </li>
+                      </ul>
                     </div>
-                    <div class="product-card hover-1 position-relative pro-rec">
-                        <div class="product-tag">Other</div>
-                        <img src="images/tws.webp" class="product-image" alt="Phone Holder">
-                        <div class="mt-3 text-center">
-                            <h6 class="fw-bold mb-1">TWS earphones</h6>
-                            <p class="rating mb-2">
-                                <i class="fa fa-star"></i> 5.0 <span class="review">(1.2k Reviews)</span>
-                            </p>
-                            <h5 class="fw-bold mb-3">$39.90</h5>
-                            <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                <button class="btn btn-outline-dark">Add to Cart</button>
-                                <button class="btn btn-dark">Buy Now</button>
-                            </div>
-                        </div>
-                    </div>
+                  </div>
                 </div>
-                <div class="rec-child">
-                    <div class="smrec-pro-card hover-1">
-                        <img src="images/piano.jpg" alt="">
-                        <div class="sm-title">
-                            <h6>Stuffus Piano</h6>
-                        </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#flush-collapseThree"
+                    >
+                      <span
+                        ><i class="fa-solid fa-ranking-star"></i> Best
+                        Seller</span
+                      >
+                    </button>
+                  </h2>
+                  <div
+                    id="flush-collapseThree"
+                    class="accordion-collapse collapse"
+                  >
+                    <div class="accordion-body p-2">
+                      <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                          <i class="fa-solid fa-bolt"></i> Top Rated
+                        </li>
+                        <li class="list-group-item">#1 Bestseller</li>
+                        <li class="list-group-item">#2 Bestseller</li>
+                        <li class="list-group-item">#3 Bestseller</li>
+                      </ul>
                     </div>
-                    <div class="product-card hover-1 position-relative pro-rec">
-                        <div class="product-tag">Other</div>
-                        <img src="images/piano.jpg" class="product-image" alt="Phone Holder">
-                        <div class="mt-3 text-center">
-                            <h6 class="fw-bold mb-1">Stuffus Piano</h6>
-                            <p class="rating mb-2">
-                                <i class="fa fa-star"></i> 5.0 <span class="review">(1.2k Reviews)</span>
-                            </p>
-                            <h5 class="fw-bold mb-3">$129.90</h5>
-                            <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                <button class="btn btn-outline-dark">Add to Cart</button>
-                                <button class="btn btn-dark">Buy Now</button>
-                            </div>
-                        </div>
-                    </div>
+                  </div>
                 </div>
-                <div class="rec-child">
-                    <div class="smrec-pro-card hover-1">
-                        <img src="images/speaker-2.jpg" alt="">
-                        <div class="sm-title">
-                            <h6>Speaker</h6>
-                        </div>
-                    </div>
-                    <div class="product-card hover-1 position-relative pro-rec">
-                        <div class="product-tag">Other</div>
-                        <img src="images/speaker-2.jpg" class="product-image" alt="Phone Holder">
-                        <div class="mt-3 text-center">
-                            <h6 class="fw-bold mb-1">Speaker</h6>
-                            <p class="rating mb-2">
-                                <i class="fa fa-star"></i> 5.0 <span class="review">(1.2k Reviews)</span>
-                            </p>
-                            <h5 class="fw-bold mb-3">$29.90</h5>
-                            <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                <button class="btn btn-outline-dark">Add to Cart</button>
-                                <button class="btn btn-dark">Buy Now</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="rec-child">
-                    <div class="smrec-pro-card hover-1">
-                        <img src="images/phone-holder.jpg" alt="">
-                        <div class="sm-title">
-                            <h6>Phone Holder</h6>
-                        </div>
-                    </div>
-                    <div class="product-card hover-1 position-relative pro-rec">
-                        <div class="product-tag">Other</div>
-                        <img src="images/phone-holder.jpg" class="product-image" alt="Phone Holder">
-                        <div class="mt-3 text-center">
-                            <h6 class="fw-bold mb-1">Phone Holder Sakti</h6>
-                            <p class="rating mb-2">
-                                <i class="fa fa-star"></i> 5.0 <span class="review">(1.2k Reviews)</span>
-                            </p>
-                            <h5 class="fw-bold mb-3">$29.90</h5>
-                            <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                <button class="btn btn-outline-dark">Add to Cart</button>
-                                <button class="btn btn-dark">Buy Now</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="rec-child">
-                    <div class="smrec-pro-card hover-1">
-                        <img src="images/earbuds.webp" alt="">
-                        <div class="sm-title">
-                            <h6>Earphone</h6>
-                        </div>
-                    </div>
-                    <div class="product-card hover-1 position-relative pro-rec">
-                        <div class="product-tag">Other</div>
-                        <img src="images/earbuds.webp" class="product-image" alt="Phone Holder">
-                        <div class="mt-3 text-center">
-                            <h6 class="fw-bold mb-1">Earphone</h6>
-                            <p class="rating mb-2">
-                                <i class="fa fa-star"></i> 5.0 <span class="review">(1.2k Reviews)</span>
-                            </p>
-                            <h5 class="fw-bold mb-3">$29.90</h5>
-                            <div class="d-flex justify-content-center gap-2 flex-wrap">
-                                <button class="btn btn-outline-dark">Add to Cart</button>
-                                <button class="btn btn-dark">Buy Now</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
+                <hr />
+              </div>
             </div>
 
+            <div class="col-12 col-md-9 col-lg-10">
+              <div class="row g-2 p-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                  <div class="product-card position-relative hover-1">
+                    <div class="product-tag">Other</div>
+                    <img
+                      src="images/phone-holder.jpg"
+                      class="product-image"
+                      alt="Phone Holder"
+                    />
+                    <div class="mt-3 text-center">
+                      <h6 class="fw-bold mb-1">Phone Holder Sakti</h6>
+                      <p class="rating mb-2">
+                        <i class="fa fa-star"></i> 5.0
+                        <span class="review">(1.2k Reviews)</span>
+                      </p>
+                      <h5 class="fw-bold mb-3">$29.90</h5>
+                      <div
+                        class="d-flex justify-content-center gap-2 flex-wrap"
+                      >
+                        <button class="btn btn-outline-dark">
+                          Add to Cart
+                        </button>
+                        <button class="btn btn-dark">Buy Now</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                  <div class="product-card hover-1 position-relative">
+                    <div class="product-tag">Other</div>
+                    <img
+                      src="images/headphone-2.jpg"
+                      class="product-image"
+                      alt="Phone Holder"
+                    />
+                    <div class="mt-3 text-center">
+                      <h6 class="fw-bold mb-1">Headsound</h6>
+                      <p class="rating mb-2">
+                        <i class="fa fa-star"></i> 5.0
+                        <span class="review">(1.2k Reviews)</span>
+                      </p>
+                      <h5 class="fw-bold mb-3">$12.90</h5>
+                      <div
+                        class="d-flex justify-content-center gap-2 flex-wrap"
+                      >
+                        <button class="btn btn-outline-dark">
+                          Add to Cart
+                        </button>
+                        <button class="btn btn-dark">Buy Now</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                  <div class="product-card hover-1 position-relative">
+                    <div class="product-tag">Other</div>
+                    <img
+                      src="images/cleaner.jpeg"
+                      class="product-image"
+                      alt="Phone Holder"
+                    />
+                    <div class="mt-3 text-center">
+                      <h6 class="fw-bold mb-1">Adudu Cleaner</h6>
+                      <p class="rating mb-2">
+                        <i class="fa fa-star"></i> 4.4
+                        <span class="review">(1k Reviews)</span>
+                      </p>
+                      <h5 class="fw-bold mb-3">$29.90</h5>
+                      <div
+                        class="d-flex justify-content-center gap-2 flex-wrap"
+                      >
+                        <button class="btn btn-outline-dark">
+                          Add to Cart
+                        </button>
+                        <button class="btn btn-dark">Buy Now</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                  <div class="product-card hover-1 position-relative">
+                    <div class="product-tag">Other</div>
+                    <img
+                      src="images/camera-2.jpg"
+                      class="product-image"
+                      alt="Phone Holder"
+                    />
+                    <div class="mt-3 text-center">
+                      <h6 class="fw-bold mb-1">Camera</h6>
+                      <p class="rating mb-2">
+                        <i class="fa fa-star"></i> 4.9
+                        <span class="review">(1.2k Reviews)</span>
+                      </p>
+                      <h5 class="fw-bold mb-3">$50.00</h5>
+                      <div
+                        class="d-flex justify-content-center gap-2 flex-wrap"
+                      >
+                        <button class="btn btn-outline-dark">
+                          Add to Cart
+                        </button>
+                        <button class="btn btn-dark">Buy Now</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                  <div class="product-card hover-1 position-relative">
+                    <div class="product-tag">Other</div>
+                    <img
+                      src="images/speaker-2.jpg"
+                      class="product-image"
+                      alt="Phone Holder"
+                    />
+                    <div class="mt-3 text-center">
+                      <h6 class="fw-bold mb-1">Stuffsus Peker 32</h6>
+                      <p class="rating mb-2">
+                        <i class="fa fa-star"></i> 5.0
+                        <span class="review">(1.2k Reviews)</span>
+                      </p>
+                      <h5 class="fw-bold mb-3">$9.90</h5>
+                      <div
+                        class="d-flex justify-content-center gap-2 flex-wrap"
+                      >
+                        <button class="btn btn-outline-dark">
+                          Add to Cart
+                        </button>
+                        <button class="btn btn-dark">Buy Now</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                  <div class="product-card hover-1 position-relative">
+                    <div class="product-tag">Other</div>
+                    <img
+                      src="images/earbuds.webp"
+                      class="product-image"
+                      alt="Phone Holder"
+                    />
+                    <div class="mt-3 text-center">
+                      <h6 class="fw-bold mb-1">Stuffus R175</h6>
+                      <p class="rating mb-2">
+                        <i class="fa fa-star"></i> 4.8
+                        <span class="review">(1.2k Reviews)</span>
+                      </p>
+                      <h5 class="fw-bold mb-3">$34.10</h5>
+                      <div
+                        class="d-flex justify-content-center gap-2 flex-wrap"
+                      >
+                        <button class="btn btn-outline-dark">
+                          Add to Cart
+                        </button>
+                        <button class="btn btn-dark">Buy Now</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                  <div class="product-card hover-1 position-relative">
+                    <div class="product-tag">Other</div>
+                    <img
+                      src="images/phone-holder.jpg"
+                      class="product-image"
+                      alt="Phone Holder"
+                    />
+                    <div class="mt-3 text-center">
+                      <h6 class="fw-bold mb-1">Phone Holder Sakti</h6>
+                      <p class="rating mb-2">
+                        <i class="fa fa-star"></i> 5.0
+                        <span class="review">(1.2k Reviews)</span>
+                      </p>
+                      <h5 class="fw-bold mb-3">$29.90</h5>
+                      <div
+                        class="d-flex justify-content-center gap-2 flex-wrap"
+                      >
+                        <button class="btn btn-outline-dark">
+                          Add to Cart
+                        </button>
+                        <button class="btn btn-dark">Buy Now</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                  <div class="product-card hover-1 position-relative">
+                    <div class="product-tag">Other</div>
+                    <img
+                      src="images/headphone-2.jpg"
+                      class="product-image"
+                      alt="Phone Holder"
+                    />
+                    <div class="mt-3 text-center">
+                      <h6 class="fw-bold mb-1">Headsound</h6>
+                      <p class="rating mb-2">
+                        <i class="fa fa-star"></i> 5.0
+                        <span class="review">(1.2k Reviews)</span>
+                      </p>
+                      <h5 class="fw-bold mb-3">$39.90</h5>
+                      <div
+                        class="d-flex justify-content-center gap-2 flex-wrap"
+                      >
+                        <button class="btn btn-outline-dark">
+                          Add to Cart
+                        </button>
+                        <button class="btn btn-dark">Buy Now</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                  <div class="product-card hover-1 position-relative">
+                    <div class="product-tag">Other</div>
+                    <img
+                      src="images/speaker-2.jpg"
+                      class="product-image"
+                      alt="Phone Holder"
+                    />
+                    <div class="mt-3 text-center">
+                      <h6 class="fw-bold mb-1">Stuffus Peker 32</h6>
+                      <p class="rating mb-2">
+                        <i class="fa fa-star"></i> 5.0
+                        <span class="review">(1.2k Reviews)</span>
+                      </p>
+                      <h5 class="fw-bold mb-3">$29.90</h5>
+                      <div
+                        class="d-flex justify-content-center gap-2 flex-wrap"
+                      >
+                        <button class="btn btn-outline-dark">
+                          Add to Cart
+                        </button>
+                        <button class="btn btn-dark">Buy Now</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="row p-3">
+                <div class="col-12 d-flex justify-content-center">
+                  <nav aria-label="Page navigation example">
+                    <ul class="pagination">
+                      <li class="page-item">
+                        <a
+                          class="page-link pagi-link"
+                          href="#"
+                          aria-label="Previous"
+                        >
+                          <span aria-hidden="true">&laquo;</span>
+                        </a>
+                      </li>
+                      <li class="page-item">
+                        <a class="page-link pagi-link" href="#">1</a>
+                      </li>
+                      <li class="page-item">
+                        <a class="page-link pagi-link" href="#">2</a>
+                      </li>
+                      <li class="page-item">
+                        <a class="page-link pagi-link" href="#">3</a>
+                      </li>
+                      <li class="page-item">
+                        <a
+                          class="page-link pagi-link"
+                          href="#"
+                          aria-label="Next"
+                        >
+                          <span aria-hidden="true">&raquo;</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </nav>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-        <footer>
-            <div class="footer1">
-                <div class="row">
-                    <div class="col-lg-8 col-md-7 footer1-sec-1 ">
-                        <div class="footer1-text">
-                            <h1>Ready to Get Our New Stuff?</h1>
-                        </div>
-                        <div class="footer1-search">
-                            <form action="">
-                                <input type="email" placeholder="Enter email" class="border-0">
-                                <div class="btn btn-outline-dark">Search</div>
-                            </form>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-5 footer1-sec-2">
-                        <h5 class="fw-bold unl">Stuff For Home Need</h5>
-                        <p class="unl">We'll listen to your needs. Identify the best approach and then create a bespoke
-                            smart EV
-                            charging solution that's right you.</p>
-                    </div>
-                </div>
+      </div>
+      <div class="recomendation">
+        <h1>
+          Explore Our Recomendation
+          <i class="fa-regular fa-circle-right hover-2"></i>
+        </h1>
+
+        <div class="rec-parent">
+          <div class="rec-child">
+            <div class="smrec-pro-card hover-1">
+              <img src="images/camera-2.jpg" alt="" />
+              <div class="sm-title">
+                <h6>Camera</h6>
+              </div>
             </div>
-            <div class="footer-2">
-                <div class="row ">
-                    <div class=" col col-lg-4 footer2-sec-1">
-                        <ul>
-                            <h6>About</h6>
-
-                            <li><a href="" class="unl">Blog</a></li>
-                            <li><a href="" class="unl">Meet The Team</a></li>
-                            <li><a href="" class="unl">Contact Us</a></li>
-
-                        </ul>
-                    </div>
-                    <div class=" col col-lg-4 footer2-sec-2">
-                        <ul>
-                            <h6>Support</h6>
-
-                            <li><a href="" class="unl">Contact Us</a></li>
-                            <li><a href="" class="unl">Shoppin</a></li>
-                            <li><a href="" class="unl">Return</a></li>
-                            <li><a href="" class="unl">FAQ</a></li>
-
-                        </ul>
-                    </div>
-                    <div class="col-md-12 col-lg-4 footer2-sec-3">
-
-                        <ul>
-                            <li>
-                                <h6>Social Media</h6>
-                            </li>
-                            <li>
-                                <ul class="d-flex flex-wrap">
-
-
-                                    <li class="hover-2"><a href=""><i class="fa-brands fa-x-twitter"></i></a></li>
-                                    <li class="hover-2"><a href=""><i class="fa-brands fa-gitlab"></i></a></li>
-                                    <li class="hover-2"><a href=""><i class="fa-brands fa-facebook-f"></i></a></li>
-                                    <li class="hover-2"><a href=""><i class="fa-brands fa-instagram"></i></a></li>
-
-                                </ul>
-                            </li>
-                        </ul>
-
-                    </div>
-
+            <div class="product-card hover-1 position-relative pro-rec">
+              <div class="product-tag">Other</div>
+              <img
+                src="images/camera-2.jpg"
+                class="product-image"
+                alt="Phone Holder"
+              />
+              <div class="mt-3 text-center">
+                <h6 class="fw-bold mb-1">Camera</h6>
+                <p class="rating mb-2">
+                  <i class="fa fa-star"></i> 4.9
+                  <span class="review">(1.2k Reviews)</span>
+                </p>
+                <h5 class="fw-bold mb-3">$50.00</h5>
+                <div class="d-flex justify-content-center gap-2 flex-wrap">
+                  <button class="btn btn-outline-dark">Add to Cart</button>
+                  <button class="btn btn-dark">Buy Now</button>
                 </div>
+              </div>
             </div>
-
-        </footer>
-
-        <hr>
-        <div>
-            <div class="copyright">
-                <div class="copyright-1 unl">
-                    <span>@copyright@2023/Stuffsus</span>
-                </div>
-                <div class="copyright-2 unl">
-                    <a href="">Terms & conditoins</a>
-                    <a href="">Privacy Policy</a>
-                </div>
+          </div>
+          <div class="rec-child">
+            <div class="smrec-pro-card hover-1">
+              <img src="images/tws.webp" alt="" />
+              <div class="sm-title">
+                <h6>TWS earphones</h6>
+              </div>
             </div>
+            <div class="product-card hover-1 position-relative pro-rec">
+              <div class="product-tag">Other</div>
+              <img
+                src="images/tws.webp"
+                class="product-image"
+                alt="Phone Holder"
+              />
+              <div class="mt-3 text-center">
+                <h6 class="fw-bold mb-1">TWS earphones</h6>
+                <p class="rating mb-2">
+                  <i class="fa fa-star"></i> 5.0
+                  <span class="review">(1.2k Reviews)</span>
+                </p>
+                <h5 class="fw-bold mb-3">$39.90</h5>
+                <div class="d-flex justify-content-center gap-2 flex-wrap">
+                  <button class="btn btn-outline-dark">Add to Cart</button>
+                  <button class="btn btn-dark">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="rec-child">
+            <div class="smrec-pro-card hover-1">
+              <img src="images/piano.jpg" alt="" />
+              <div class="sm-title">
+                <h6>Stuffus Piano</h6>
+              </div>
+            </div>
+            <div class="product-card hover-1 position-relative pro-rec">
+              <div class="product-tag">Other</div>
+              <img
+                src="images/piano.jpg"
+                class="product-image"
+                alt="Phone Holder"
+              />
+              <div class="mt-3 text-center">
+                <h6 class="fw-bold mb-1">Stuffus Piano</h6>
+                <p class="rating mb-2">
+                  <i class="fa fa-star"></i> 5.0
+                  <span class="review">(1.2k Reviews)</span>
+                </p>
+                <h5 class="fw-bold mb-3">$129.90</h5>
+                <div class="d-flex justify-content-center gap-2 flex-wrap">
+                  <button class="btn btn-outline-dark">Add to Cart</button>
+                  <button class="btn btn-dark">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="rec-child">
+            <div class="smrec-pro-card hover-1">
+              <img src="images/speaker-2.jpg" alt="" />
+              <div class="sm-title">
+                <h6>Speaker</h6>
+              </div>
+            </div>
+            <div class="product-card hover-1 position-relative pro-rec">
+              <div class="product-tag">Other</div>
+              <img
+                src="images/speaker-2.jpg"
+                class="product-image"
+                alt="Phone Holder"
+              />
+              <div class="mt-3 text-center">
+                <h6 class="fw-bold mb-1">Speaker</h6>
+                <p class="rating mb-2">
+                  <i class="fa fa-star"></i> 5.0
+                  <span class="review">(1.2k Reviews)</span>
+                </p>
+                <h5 class="fw-bold mb-3">$29.90</h5>
+                <div class="d-flex justify-content-center gap-2 flex-wrap">
+                  <button class="btn btn-outline-dark">Add to Cart</button>
+                  <button class="btn btn-dark">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="rec-child">
+            <div class="smrec-pro-card hover-1">
+              <img src="images/phone-holder.jpg" alt="" />
+              <div class="sm-title">
+                <h6>Phone Holder</h6>
+              </div>
+            </div>
+            <div class="product-card hover-1 position-relative pro-rec">
+              <div class="product-tag">Other</div>
+              <img
+                src="images/phone-holder.jpg"
+                class="product-image"
+                alt="Phone Holder"
+              />
+              <div class="mt-3 text-center">
+                <h6 class="fw-bold mb-1">Phone Holder Sakti</h6>
+                <p class="rating mb-2">
+                  <i class="fa fa-star"></i> 5.0
+                  <span class="review">(1.2k Reviews)</span>
+                </p>
+                <h5 class="fw-bold mb-3">$29.90</h5>
+                <div class="d-flex justify-content-center gap-2 flex-wrap">
+                  <button class="btn btn-outline-dark">Add to Cart</button>
+                  <button class="btn btn-dark">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="rec-child">
+            <div class="smrec-pro-card hover-1">
+              <img src="images/earbuds.webp" alt="" />
+              <div class="sm-title">
+                <h6>Earphone</h6>
+              </div>
+            </div>
+            <div class="product-card hover-1 position-relative pro-rec">
+              <div class="product-tag">Other</div>
+              <img
+                src="images/earbuds.webp"
+                class="product-image"
+                alt="Phone Holder"
+              />
+              <div class="mt-3 text-center">
+                <h6 class="fw-bold mb-1">Earphone</h6>
+                <p class="rating mb-2">
+                  <i class="fa fa-star"></i> 5.0
+                  <span class="review">(1.2k Reviews)</span>
+                </p>
+                <h5 class="fw-bold mb-3">$29.90</h5>
+                <div class="d-flex justify-content-center gap-2 flex-wrap">
+                  <button class="btn btn-outline-dark">Add to Cart</button>
+                  <button class="btn btn-dark">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
+      <footer>
+        <div class="footer1">
+          <div class="row">
+            <div class="col-lg-8 col-md-7 footer1-sec-1">
+              <div class="footer1-text">
+                <h1>Ready to Get Our New Stuff?</h1>
+              </div>
+              <div class="footer1-search">
+                <form action="">
+                  <input
+                    type="email"
+                    placeholder="Enter email"
+                    class="border-0"
+                  />
+                  <div class="btn btn-outline-dark">Search</div>
+                </form>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-5 footer1-sec-2">
+              <h5 class="fw-bold unl">Stuff For Home Need</h5>
+              <p class="unl">
+                We'll listen to your needs. Identify the best approach and then
+                create a bespoke smart EV charging solution that's right you.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="footer-2">
+          <div class="row">
+            <div class="col col-lg-4 footer2-sec-1">
+              <ul>
+                <h6>About</h6>
 
+                <li><a href="" class="unl">Blog</a></li>
+                <li><a href="" class="unl">Meet The Team</a></li>
+                <li><a href="" class="unl">Contact Us</a></li>
+              </ul>
+            </div>
+            <div class="col col-lg-4 footer2-sec-2">
+              <ul>
+                <h6>Support</h6>
 
+                <li><a href="" class="unl">Contact Us</a></li>
+                <li><a href="" class="unl">Shoppin</a></li>
+                <li><a href="" class="unl">Return</a></li>
+                <li><a href="" class="unl">FAQ</a></li>
+              </ul>
+            </div>
+            <div class="col-md-12 col-lg-4 footer2-sec-3">
+              <ul>
+                <li>
+                  <h6>Social Media</h6>
+                </li>
+                <li>
+                  <ul class="d-flex flex-wrap">
+                    <li class="hover-2">
+                      <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                    </li>
+                    <li class="hover-2">
+                      <a href=""><i class="fa-brands fa-gitlab"></i></a>
+                    </li>
+                    <li class="hover-2">
+                      <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                    </li>
+                    <li class="hover-2">
+                      <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <hr />
+      <div>
+        <div class="copyright">
+          <div class="copyright-1 unl">
+            <span>@copyright@2023/Stuffsus</span>
+          </div>
+          <div class="copyright-2 unl">
+            <a href="">Terms & conditoins</a>
+            <a href="">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
-        crossorigin="anonymous"></script>
-</body>
-
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </body>
 </html>
